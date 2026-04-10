@@ -61,7 +61,8 @@ weather-app/
 
 ## 📸 Screenshot
 
-(Add your project screenshot here)
+<img width="1546" height="836" alt="Screenshot 2026-04-10 110504" src="https://github.com/user-attachments/assets/a22aea3d-204f-4764-833e-e26f9c8de929" />
+
 
 ---
 
